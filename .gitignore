@@ -1,0 +1,9 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Full multi-city source (kept local; repo ships compact delhi_ncr_aqi.csv)
+data/city_day.csv
